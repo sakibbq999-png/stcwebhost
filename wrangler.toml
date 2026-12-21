@@ -1,0 +1,12 @@
+name = "stc-host"
+compatibility_date = "2026-12-21"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stc-host-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "SITES"
+bucket_name = "stc-host-sites"
